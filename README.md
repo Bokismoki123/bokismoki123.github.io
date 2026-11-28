@@ -22,7 +22,7 @@ Lalu buka http://localhost:8080.
 
 ## Mengganti isi undangan
 
-Edit `config.js` untuk mengganti nama pasangan, tanggal, foto, orang tua, acara, kisah cinta, daftar turut mengundang, galeri, dan musik. Jadwal saat ini adalah **Sabtu, 23 Januari 2027**: pemberkatan pukul **09.00–11.00 WIB** di Gereja GPdI Shalom Batam, Jl. Bida Ayu Pintu 1, Kec. Sei Beduk, Kota Batam; acara adat pukul **12.00–17.00 WIB** di Gedung Serbaguna Lt. 4 Bida Ayu Trade Center, Kec. Sei Beduk, Kota Batam. Hitungan mundur berhenti di nol ketika tanggal tersebut sudah berlalu. Foto, nama orang tua, kisah cinta, serta daftar turut mengundang masih menggunakan data contoh dari referensi dan dapat diganti.
+Edit `config.js` untuk mengganti nama pasangan, tanggal, foto, orang tua, acara, kisah cinta, daftar turut mengundang, galeri, dan musik. Jadwal saat ini adalah **Sabtu, 23 Januari 2027**: pemberkatan pukul **09.00–11.00 WIB** di Gereja GPdI Shalom Batam, Jl. Bida Ayu Pintu 1, Kec. Sei Beduk, Kota Batam; acara adat pukul **12.00–17.00 WIB** di Gedung Serbaguna Lt. 4 Bida Ayu Trade Center, Kec. Sei Beduk, Kota Batam. Hitungan mundur berhenti di nol ketika tanggal tersebut sudah berlalu. Foto, kisah cinta, serta daftar turut mengundang masih menggunakan data contoh dari referensi dan dapat diganti.
 
 Isi `whatsapp` dengan nomor pengantin berformat internasional, misalnya format `62812xxxxxxxx`, tanpa tanda `+`. Jika kosong, pengunjung memilih kontak tujuan di WhatsApp.
 

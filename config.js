@@ -7,12 +7,12 @@ window.INVITATION = {
   greeting: 'Atas berkat dan rahmat Tuhan Yang Maha Esa, kami mengundang Bapak/Ibu/Saudara/i untuk menghadiri acara pernikahan kami.',
   groom: {
     name: 'Rian Chris Sesario Sinaga',
-    parents: 'Bapak T. Sinaga & Ibu M. br. Nainggolan',
+    parents: 'Bapak A. Sinaga & Ibu R. Sitinjak',
     photo: 'assets/groom.jpg'
   },
   bride: {
     name: 'Monaeka Sitinjak',
-    parents: 'Bapak J. Simanjuntak & Ibu R. br. Hutagalung',
+    parents: 'Bapak S. Sitinjak & Ibu D. Tambunan',
     photo: 'assets/bride.jpg'
   },
   coverImages: ['assets/cover-1.jpg', 'assets/cover-2.jpg', 'assets/cover-3.jpg'],
