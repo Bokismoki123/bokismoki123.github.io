@@ -16,8 +16,7 @@
     use.setAttribute('href', '#i-' + name); svg.append(use); return svg;
   };
   const date = value => new Date(value.length === 10 ? value + 'T12:00:00+07:00' : value);
-  const formatDate = value => new Intl.DateTimeFormat('id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' }).format(date(value));
-  const shortDate = value => new Intl.DateTimeFormat('id-ID', { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'Asia/Jakarta' }).format(date(value)).replaceAll('/', ' · ');
+  const formatDate = value => new Intl.DateTimeFormat('id-ID', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' }).format(date(value));
   let toastTimer;
   function toast(text) { $('#toast').textContent = text; $('#toast').classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(() => $('#toast').classList.remove('show'), 4500); }
   const safeExternalUrl = value => { try { const u = new URL(value); return ['https:', 'http:'].includes(u.protocol) ? u.href : ''; } catch { return ''; } };
@@ -27,20 +26,16 @@
     if (value !== undefined) node.textContent = value;
   });
   document.title = c.couple + ' — Undangan Pernikahan';
-  $('#cover-date').textContent = shortDate(c.date);
+  $('#cover-date').textContent = formatDate(c.date);
   $('#footer-date').textContent = formatDate(c.date);
   const guest = new URLSearchParams(location.search).get('to')?.trim().slice(0, 100);
   if (guest) { $('#guest-name').textContent = guest; $('#rsvp-name').value = guest; }
   for (const who of ['groom', 'bride']) {
     $('#' + who + '-photo').src = c[who].photo;
     $('#' + who + '-photo').alt = c[who].name + ' mengenakan busana adat Batak';
-    const instagram = c[who].instagram.replace(/^@/, '');
-    const link = $('#' + who + '-instagram');
-    link.href = 'https://www.instagram.com/' + encodeURIComponent(instagram) + '/';
-    link.lastElementChild.textContent = instagram;
-    link.hidden = !instagram;
   }
   $('.closing-photo').src = c.closingImage;
+  $('.closing-photo').alt = c.couple;
   const initials = c.couple.split('&').map(s => s.trim()[0] || '').join(' & ');
   $('.footer-monogram').textContent = initials;
 

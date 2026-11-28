@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#150608">
-  <meta name="description" content="Dengan penuh kasih, kami mengundang Anda merayakan pernikahan Ucok & Butet. Mauliate Godang — Horas!">
-  <meta property="og:title" content="Pernikahan Ucok & Butet">
+  <meta name="description" content="Undangan pernikahan Rian Chris Sesario Sinaga &amp; Monaeka Sitinjak. Sabtu, 23 Januari 2027, Batam. Mauliate Godang — Horas!">
+  <meta property="og:title" content="Pernikahan Rian Chris Sesario Sinaga &amp; Monaeka Sitinjak">
   <meta property="og:description" content="Sebuah cerita, dua hati, satu janji. Buka undangan pernikahan kami.">
-  <title>Ucok & Butet — Undangan Pernikahan</title>
+  <title>Rian Chris Sesario Sinaga &amp; Monaeka Sitinjak — Undangan Pernikahan</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/cover-1.jpg" as="image" fetchpriority="high">
   <link rel="stylesheet" href="assets/fonts.css">
@@ -45,8 +45,8 @@
     <img class="ornament ornament-top" src="assets/ornament-top.png" alt="" aria-hidden="true">
     <div class="cover-heading">
       <p class="eyebrow ruled" data-bind="coverTitle">The Wedding Of</p>
-      <h1 data-bind="couple">Ucok &amp; Butet</h1>
-      <p class="cover-date ruled" id="cover-date">15 · 08 · 2026</p>
+      <h1 class="couple-names"><span data-bind="groom.name">Rian Chris Sesario Sinaga</span><span class="couple-ampersand">&amp;</span><span data-bind="bride.name">Monaeka Sitinjak</span></h1>
+      <p class="cover-date ruled" id="cover-date">Sabtu, 23 Januari 2027</p>
     </div>
     <div class="cover-guest">
       <p class="eyebrow guest-label">Kepada Yth.</p>
@@ -65,7 +65,7 @@
       <div class="hero-content">
         <svg class="batak-house" aria-hidden="true"><use href="#i-house"/></svg>
         <p class="eyebrow">Pernikahan</p>
-        <h2 class="hero-title" data-bind="couple" tabindex="-1">Ucok &amp; Butet</h2>
+        <h2 class="hero-title couple-names" tabindex="-1"><span data-bind="groom.name">Rian Chris Sesario Sinaga</span><span class="couple-ampersand">&amp;</span><span data-bind="bride.name">Monaeka Sitinjak</span></h2>
         <p class="hero-intro" data-bind="greeting">Atas berkat dan rahmat Tuhan Yang Maha Esa, kami mengundang Bapak/Ibu/Saudara/i untuk menghadiri acara pernikahan kami.</p>
       </div>
       <a class="scroll-cue" href="#groom"><span>Scroll down</span><svg class="icon"><use href="#i-chevron"/></svg></a>
@@ -75,22 +75,20 @@
     <section class="person-section section" id="groom" aria-labelledby="groom-name">
       <div class="reveal person-content">
         <p class="eyebrow">Pengantin pria</p>
-        <div class="portrait-frame"><img id="groom-photo" src="assets/groom.jpg" alt="Ucok Sinaga mengenakan busana adat Batak" width="600" height="750" loading="lazy"></div>
-        <h2 id="groom-name" data-bind="groom.name">Ucok Sinaga</h2>
+        <div class="portrait-frame"><img id="groom-photo" src="assets/groom.jpg" alt="Rian Chris Sesario Sinaga mengenakan busana adat Batak" width="600" height="750" loading="lazy"></div>
+        <h2 id="groom-name" data-bind="groom.name">Rian Chris Sesario Sinaga</h2>
         <span class="small-divider" aria-hidden="true"></span>
         <p class="parents" data-bind="groom.parents">Bapak T. Sinaga &amp; Ibu M. br. Nainggolan</p>
-        <a class="instagram" id="groom-instagram" href="https://instagram.com/ucok.sinaga" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">@</span><span>ucok.sinaga</span></a>
       </div>
     </section>
 
     <section class="person-section section bride-section" id="bride" aria-labelledby="bride-name">
       <div class="reveal person-content">
         <p class="eyebrow">Pengantin wanita</p>
-        <div class="portrait-frame"><img id="bride-photo" src="assets/bride.jpg" alt="Butet Simanjuntak mengenakan busana adat Batak" width="600" height="750" loading="lazy"></div>
-        <h2 id="bride-name" data-bind="bride.name">Butet Simanjuntak</h2>
+        <div class="portrait-frame"><img id="bride-photo" src="assets/bride.jpg" alt="Monaeka Sitinjak mengenakan busana adat Batak" width="600" height="750" loading="lazy"></div>
+        <h2 id="bride-name" data-bind="bride.name">Monaeka Sitinjak</h2>
         <span class="small-divider" aria-hidden="true"></span>
         <p class="parents" data-bind="bride.parents">Bapak J. Simanjuntak &amp; Ibu R. br. Hutagalung</p>
-        <a class="instagram" id="bride-instagram" href="https://instagram.com/butet.simanjuntak" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">@</span><span>butet.simanjuntak</span></a>
       </div>
     </section>
 
@@ -116,7 +114,7 @@
     <section class="quote-section section" aria-label="Ayat pernikahan"><div class="quote-inner reveal"><span class="quote-mark" aria-hidden="true">“</span><blockquote data-bind="quote">Kasih itu sabar; kasih itu murah hati; ia tidak cemburu. Ia tidak memegahkan diri dan tidak sombong.</blockquote><p class="quote-source" data-bind="quoteSource">1 Korintus 13:4</p><div class="flourish" aria-hidden="true"><span>✧</span></div></div></section>
 
     <section class="events-section section" id="events" aria-labelledby="events-title">
-      <div class="section-heading reveal"><p class="eyebrow">Hari yang dinantikan</p><h2 id="events-title">Rangkaian Acara</h2><p class="city" data-bind="city">Jakarta</p></div>
+      <div class="section-heading reveal"><p class="eyebrow">Hari yang dinantikan</p><h2 id="events-title">Rangkaian Acara</h2><p class="city" data-bind="city">Batam</p></div>
       <div class="events-grid" id="events-grid"></div>
       <p class="event-footnote reveal">Merupakan suatu kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
     </section>
@@ -145,8 +143,8 @@
     </section>
 
     <footer class="closing" id="closing">
-      <img class="closing-photo" src="assets/closing.jpg" alt="Ucok dan Butet" loading="lazy"><div class="closing-shade"></div>
-      <div class="closing-content reveal"><p class="eyebrow">Terima kasih</p><h2>Sampai bertemu<br>di hari bahagia kami.</h2><p data-bind="closing">Kehadiran dan doa restu Bapak / Ibu / Saudara/i merupakan suatu kehormatan dan kebahagiaan bagi kami.</p><p class="salutation" data-bind="salutation">Mauliate Godang — Horas!</p><h3 data-bind="couple">Ucok &amp; Butet</h3><span class="footer-date" id="footer-date">15 Agustus 2026</span><span class="footer-monogram" aria-hidden="true">U <span>&amp;</span> B</span></div>
+      <img class="closing-photo" src="assets/closing.jpg" alt="Rian Chris Sesario Sinaga dan Monaeka Sitinjak" loading="lazy"><div class="closing-shade"></div>
+      <div class="closing-content reveal"><p class="eyebrow">Terima kasih</p><h2>Sampai bertemu<br>di hari bahagia kami.</h2><p data-bind="closing">Kehadiran dan doa restu Bapak / Ibu / Saudara/i merupakan suatu kehormatan dan kebahagiaan bagi kami.</p><p class="salutation" data-bind="salutation">Mauliate Godang — Horas!</p><h3 class="couple-names"><span data-bind="groom.name">Rian Chris Sesario Sinaga</span><span class="couple-ampersand">&amp;</span><span data-bind="bride.name">Monaeka Sitinjak</span></h3><span class="footer-date" id="footer-date">Sabtu, 23 Januari 2027</span><span class="footer-monogram" aria-hidden="true">R <span>&amp;</span> M</span></div>
       <img class="ornament ornament-bottom" src="assets/ornament-bottom.png" alt="">
     </footer>
   </main>
@@ -158,7 +156,7 @@
   <audio id="background-music" preload="none" loop></audio>
   <div id="toast" class="toast" role="status"></div>
 
-  <dialog class="menu-dialog" id="menu-dialog" aria-labelledby="menu-title"><button class="dialog-close" data-close-dialog type="button" aria-label="Tutup menu"><svg class="icon"><use href="#i-close"/></svg></button><p class="eyebrow">Ucok &amp; Butet</p><h2 id="menu-title">Undangan Kami</h2><nav aria-label="Semua bagian undangan"><a href="#home">Pembuka</a><a href="#groom">Kedua Mempelai</a><a href="#story">Kisah Cinta</a><a href="#events">Rangkaian Acara</a><a href="#gallery">Galeri Kebahagiaan</a><a href="#rsvp">RSVP &amp; Ucapan</a></nav><div class="flourish" aria-hidden="true"><span>✧</span></div></dialog>
+  <dialog class="menu-dialog" id="menu-dialog" aria-labelledby="menu-title"><button class="dialog-close" data-close-dialog type="button" aria-label="Tutup menu"><svg class="icon"><use href="#i-close"/></svg></button><p class="eyebrow" data-bind="couple">Rian Chris Sesario Sinaga &amp; Monaeka Sitinjak</p><h2 id="menu-title">Undangan Kami</h2><nav aria-label="Semua bagian undangan"><a href="#home">Pembuka</a><a href="#groom">Kedua Mempelai</a><a href="#story">Kisah Cinta</a><a href="#events">Rangkaian Acara</a><a href="#gallery">Galeri Kebahagiaan</a><a href="#rsvp">RSVP &amp; Ucapan</a></nav><div class="flourish" aria-hidden="true"><span>✧</span></div></dialog>
   <dialog class="lightbox" id="lightbox" aria-label="Galeri foto"><button class="dialog-close" data-close-dialog type="button" aria-label="Tutup foto"><svg class="icon"><use href="#i-close"/></svg></button><button class="lightbox-prev" id="photo-prev" type="button" aria-label="Foto sebelumnya"><svg class="icon"><use href="#i-next"/></svg></button><figure><img id="lightbox-image" src="assets/gallery-1.jpg" alt=""><figcaption id="lightbox-caption"></figcaption></figure><button class="lightbox-next" id="photo-next" type="button" aria-label="Foto berikutnya"><svg class="icon"><use href="#i-next"/></svg></button></dialog>
   <noscript><p class="noscript-note">Aktifkan JavaScript untuk membuka galeri, musik, dan mengirim ucapan melalui WhatsApp.</p></noscript>
 </body>

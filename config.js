@@ -1,20 +1,18 @@
 // Ubah isi undangan di sini. Tidak memerlukan database atau proses build.
 window.INVITATION = {
-  couple: 'Ucok & Butet',
-  date: '2026-08-15T09:00:00+07:00',
-  city: 'Jakarta',
+  couple: 'Rian Chris Sesario Sinaga & Monaeka Sitinjak',
+  date: '2027-01-23T09:00:00+07:00',
+  city: 'Batam',
   coverTitle: 'The Wedding Of',
   greeting: 'Atas berkat dan rahmat Tuhan Yang Maha Esa, kami mengundang Bapak/Ibu/Saudara/i untuk menghadiri acara pernikahan kami.',
   groom: {
-    name: 'Ucok Sinaga',
+    name: 'Rian Chris Sesario Sinaga',
     parents: 'Bapak T. Sinaga & Ibu M. br. Nainggolan',
-    instagram: 'ucok.sinaga',
     photo: 'assets/groom.jpg'
   },
   bride: {
-    name: 'Butet Simanjuntak',
+    name: 'Monaeka Sitinjak',
     parents: 'Bapak J. Simanjuntak & Ibu R. br. Hutagalung',
-    instagram: 'butet.simanjuntak',
     photo: 'assets/bride.jpg'
   },
   coverImages: ['assets/cover-1.jpg', 'assets/cover-2.jpg', 'assets/cover-3.jpg'],
@@ -27,8 +25,8 @@ window.INVITATION = {
   quote: 'Kasih itu sabar; kasih itu murah hati; ia tidak cemburu. Ia tidak memegahkan diri dan tidak sombong.',
   quoteSource: '1 Korintus 13:4',
   events: [
-    { title: 'Pemberkatan Nikah', date: '2026-08-15', start: '09:00', end: '11:00', venue: 'HKBP Sudirman', address: 'Jl. Jend. Sudirman No. 123, Jakarta', mapsUrl: '' },
-    { title: 'Pesta Adat', subtitle: 'Ulaon Unjuk', date: '2026-08-15', start: '12:00', end: '', venue: 'Gedung Mulia Raja', address: 'Jl. Kebon Nanas, Jakarta Timur', mapsUrl: '' }
+    { title: 'Pemberkatan Nikah', date: '2027-01-23', start: '09:00', end: '11:00', venue: 'Gereja GPdI Shalom Batam', address: 'Jl. Bida Ayu Pintu 1, Kec. Sei Beduk, Kota Batam', mapsUrl: '' },
+    { title: 'Acara Adat', subtitle: 'Ulaon Unjuk', date: '2027-01-23', start: '12:00', end: '17:00', venue: 'Gedung Serbaguna Lt. 4 Bida Ayu Trade Center', address: 'Kec. Sei Beduk, Kota Batam', mapsUrl: '' }
   ],
   cohosts: [{ name: 'Bp. Ucok / Br. Manurung', relation: 'Natorasna', city: 'Jakarta' }],
   gallery: Array.from({ length: 8 }, (_, i) => 'assets/gallery-' + (i + 1) + '.jpg'),

@@ -1,6 +1,6 @@
 # Undangan Pernikahan — Batak Nauli
 
-Undangan pernikahan Ucok & Butet dengan HTML, CSS, dan JavaScript biasa. Tidak ada database, backend, instalasi dependensi, atau proses build. Foto, ornamen Batak, font, dan musik disimpan lokal di `assets/`.
+Undangan pernikahan Rian Chris Sesario Sinaga & Monaeka Sitinjak pada Sabtu, 23 Januari 2027 di Batam, dengan HTML, CSS, dan JavaScript biasa. Tidak ada database, backend, instalasi dependensi, atau proses build. Foto, ornamen Batak, font, dan musik disimpan lokal di `assets/`.
 
 ## GitHub Pages
 
@@ -22,7 +22,7 @@ Lalu buka http://localhost:8080.
 
 ## Mengganti isi undangan
 
-Edit `config.js` untuk mengganti nama pasangan, tanggal, foto, orang tua, Instagram, acara, kisah cinta, daftar turut mengundang, galeri, dan musik. Data awal menggunakan contoh Ucok & Butet dengan tanggal **15 Agustus 2026**. Hitungan mundur berhenti di nol ketika tanggal tersebut sudah berlalu.
+Edit `config.js` untuk mengganti nama pasangan, tanggal, foto, orang tua, acara, kisah cinta, daftar turut mengundang, galeri, dan musik. Jadwal saat ini adalah **Sabtu, 23 Januari 2027**: pemberkatan pukul **09.00–11.00 WIB** di Gereja GPdI Shalom Batam, Jl. Bida Ayu Pintu 1, Kec. Sei Beduk, Kota Batam; acara adat pukul **12.00–17.00 WIB** di Gedung Serbaguna Lt. 4 Bida Ayu Trade Center, Kec. Sei Beduk, Kota Batam. Hitungan mundur berhenti di nol ketika tanggal tersebut sudah berlalu. Foto, nama orang tua, kisah cinta, serta daftar turut mengundang masih menggunakan data contoh dari referensi dan dapat diganti.
 
 Isi `whatsapp` dengan nomor pengantin berformat internasional, misalnya format `62812xxxxxxxx`, tanpa tanda `+`. Jika kosong, pengunjung memilih kontak tujuan di WhatsApp.
 
@@ -31,7 +31,7 @@ Isi `whatsapp` dengan nomor pengantin berformat internasional, misalnya format `
 - Sampul dengan slideshow dan animasi pembuka.
 - Tampilan responsif, profil mempelai, kisah cinta, dan rangkaian acara.
 - Hitungan mundur dan unduhan kalender `.ics`.
-- Tautan lokasi Google Maps dan Instagram.
+- Tautan lokasi Google Maps.
 - Galeri dengan lightbox, navigasi keyboard, dan penutupan Escape.
 - Musik lokal dengan kontrol putar/jeda.
 - Formulir RSVP menyiapkan pesan WhatsApp; pengunjung menyelesaikan pengiriman di WhatsApp.
