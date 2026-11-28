@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#150608">
+  <meta name="description" content="Dengan penuh kasih, kami mengundang Anda merayakan pernikahan Ucok & Butet. Mauliate Godang — Horas!">
+  <meta property="og:title" content="Pernikahan Ucok & Butet">
+  <meta property="og:description" content="Sebuah cerita, dua hati, satu janji. Buka undangan pernikahan kami.">
+  <title>Ucok & Butet — Undangan Pernikahan</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/cover-1.jpg" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+  <noscript><style>.cover{display:none!important}body{overflow:auto!important}main[hidden]{display:block!important}.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="m3 9 9-6 9 6v11H3Z"/><path d="m3 9 9 7 9-7M3 20l6-6m12 6-6-6"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v11h-6v-7H9v7H3Z"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="7" r="3.5"/><path d="M5 21v-3a7 7 0 0 1 14 0v3"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M5 6h14M5 12h14M5 18h14"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 11h18m-13 5h2m4 0h2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l4 2"/></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13M9 9l11-2"/><ellipse cx="6" cy="18" rx="3" ry="2.5"/><ellipse cx="17" cy="16" rx="3" ry="2.5"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></symbol>
+    <symbol id="i-house" viewBox="0 0 160 180">
+      <path d="M80 8 16 132h128L80 8Zm0 18L29 124h102L80 26Zm0 17L43 117h74L80 43ZM23 132v13h114v-13M35 145v17m90-17v17M48 145v26m64-26v26M25 157h110M25 166h110M40 139h80M80 65l-24 46h48L80 65ZM54 89h52M47 100h66M38 116h84M32 125h96M65 113V95h30v18M70 152v20m20-20v20"/>
+      <path d="M80 1v14M13 135l-5-5 65-112M147 135l5-5L87 18M57 75h46M67 59h26M72 48h16"/>
+    </symbol>
+  </svg>
+
+  <section class="cover" id="cover" aria-label="Sampul undangan">
+    <div class="cover-slides" aria-hidden="true"></div>
+    <div class="cover-shade"></div>
+    <img class="ornament ornament-top" src="assets/ornament-top.png" alt="" aria-hidden="true">
+    <div class="cover-heading">
+      <p class="eyebrow ruled" data-bind="coverTitle">The Wedding Of</p>
+      <h1 data-bind="couple">Ucok &amp; Butet</h1>
+      <p class="cover-date ruled" id="cover-date">15 · 08 · 2026</p>
+    </div>
+    <div class="cover-guest">
+      <p class="eyebrow guest-label">Kepada Yth.</p>
+      <h2 id="guest-name">Tamu Terhormat</h2>
+      <p class="cover-note">Tanpa mengurangi rasa hormat, kami mengundang Anda untuk hadir di acara pernikahan kami.</p>
+      <button class="button button-cover" id="open-invitation" type="button"><svg class="icon"><use href="#i-mail"/></svg>Buka undangan</button>
+    </div>
+    <img class="ornament ornament-bottom" src="assets/ornament-bottom.png" alt="" aria-hidden="true">
+  </section>
+
+  <main id="invitation" hidden>
+    <div class="page-background" aria-hidden="true"></div>
+    <section class="hero" id="home" aria-label="Pernikahan">
+      <div class="hero-slides" aria-hidden="true"></div><div class="hero-shade"></div>
+      <img class="ornament ornament-top" src="assets/ornament-top.png" alt="">
+      <div class="hero-content">
+        <svg class="batak-house" aria-hidden="true"><use href="#i-house"/></svg>
+        <p class="eyebrow">Pernikahan</p>
+        <h2 class="hero-title" data-bind="couple" tabindex="-1">Ucok &amp; Butet</h2>
+        <p class="hero-intro" data-bind="greeting">Atas berkat dan rahmat Tuhan Yang Maha Esa, kami mengundang Bapak/Ibu/Saudara/i untuk menghadiri acara pernikahan kami.</p>
+      </div>
+      <a class="scroll-cue" href="#groom"><span>Scroll down</span><svg class="icon"><use href="#i-chevron"/></svg></a>
+      <img class="ornament ornament-bottom" src="assets/ornament-bottom.png" alt="">
+    </section>
+
+    <section class="person-section section" id="groom" aria-labelledby="groom-name">
+      <div class="reveal person-content">
+        <p class="eyebrow">Pengantin pria</p>
+        <div class="portrait-frame"><img id="groom-photo" src="assets/groom.jpg" alt="Ucok Sinaga mengenakan busana adat Batak" width="600" height="750" loading="lazy"></div>
+        <h2 id="groom-name" data-bind="groom.name">Ucok Sinaga</h2>
+        <span class="small-divider" aria-hidden="true"></span>
+        <p class="parents" data-bind="groom.parents">Bapak T. Sinaga &amp; Ibu M. br. Nainggolan</p>
+        <a class="instagram" id="groom-instagram" href="https://instagram.com/ucok.sinaga" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">@</span><span>ucok.sinaga</span></a>
+      </div>
+    </section>
+
+    <section class="person-section section bride-section" id="bride" aria-labelledby="bride-name">
+      <div class="reveal person-content">
+        <p class="eyebrow">Pengantin wanita</p>
+        <div class="portrait-frame"><img id="bride-photo" src="assets/bride.jpg" alt="Butet Simanjuntak mengenakan busana adat Batak" width="600" height="750" loading="lazy"></div>
+        <h2 id="bride-name" data-bind="bride.name">Butet Simanjuntak</h2>
+        <span class="small-divider" aria-hidden="true"></span>
+        <p class="parents" data-bind="bride.parents">Bapak J. Simanjuntak &amp; Ibu R. br. Hutagalung</p>
+        <a class="instagram" id="bride-instagram" href="https://instagram.com/butet.simanjuntak" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">@</span><span>butet.simanjuntak</span></a>
+      </div>
+    </section>
+
+    <section class="story-section section" id="story" aria-labelledby="story-title">
+      <div class="section-heading reveal"><p class="eyebrow">Kisah kami</p><h2 id="story-title">Kisah Cinta Kami</h2><div class="flourish" aria-hidden="true"><span>✧</span></div></div>
+      <div class="story-timeline" id="story-timeline"></div>
+    </section>
+
+    <section class="countdown-section section" aria-labelledby="countdown-title">
+      <div class="countdown-inner reveal">
+        <p class="eyebrow" id="countdown-title">Menuju hari bahagia</p>
+        <div class="countdown" role="timer" aria-label="Hitungan mundur pernikahan">
+          <div><span id="days">00</span><span class="countdown-label">Hari</span></div><b>:</b>
+          <div><span id="hours">00</span><span class="countdown-label">Jam</span></div><b>:</b>
+          <div><span id="minutes">00</span><span class="countdown-label">Menit</span></div><b>:</b>
+          <div><span id="seconds">00</span><span class="countdown-label">Detik</span></div>
+        </div>
+        <p class="countdown-message" id="countdown-message"></p>
+        <button class="button button-outline" id="save-calendar" type="button"><svg class="icon"><use href="#i-calendar"/></svg>Simpan ke kalender</button>
+      </div>
+    </section>
+
+    <section class="quote-section section" aria-label="Ayat pernikahan"><div class="quote-inner reveal"><span class="quote-mark" aria-hidden="true">“</span><blockquote data-bind="quote">Kasih itu sabar; kasih itu murah hati; ia tidak cemburu. Ia tidak memegahkan diri dan tidak sombong.</blockquote><p class="quote-source" data-bind="quoteSource">1 Korintus 13:4</p><div class="flourish" aria-hidden="true"><span>✧</span></div></div></section>
+
+    <section class="events-section section" id="events" aria-labelledby="events-title">
+      <div class="section-heading reveal"><p class="eyebrow">Hari yang dinantikan</p><h2 id="events-title">Rangkaian Acara</h2><p class="city" data-bind="city">Jakarta</p></div>
+      <div class="events-grid" id="events-grid"></div>
+      <p class="event-footnote reveal">Merupakan suatu kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+    </section>
+
+    <section class="cohosts-section section" aria-labelledby="cohosts-title"><div class="reveal"><p class="eyebrow">Dengan penuh sukacita</p><h2 id="cohosts-title">Turut Mengundang</h2><div class="cohosts-list" id="cohosts-list"></div></div></section>
+
+    <section class="gallery-section section" id="gallery" aria-labelledby="gallery-title">
+      <div class="section-heading reveal"><p class="eyebrow">Setiap detik, sebuah kenangan</p><h2 id="gallery-title">Galeri Kebahagiaan</h2><div class="flourish" aria-hidden="true"><span>✧</span></div></div>
+      <div class="gallery-grid" id="gallery-grid"></div><p class="gallery-hint">Sentuh foto untuk melihat lebih dekat.</p>
+    </section>
+
+    <section class="rsvp-section section" id="rsvp" aria-labelledby="rsvp-title">
+      <div class="section-heading reveal"><p class="eyebrow">Doa &amp; restu Anda</p><h2 id="rsvp-title">RSVP &amp; Ucapan</h2><p>Kehadiran dan doa restu Anda merupakan karunia yang tak ternilai harganya bagi kami.</p></div>
+      <div class="rsvp-card reveal">
+        <h3>Kirim Ucapan</h3>
+        <form id="rsvp-form">
+          <label for="rsvp-name">Nama</label><input id="rsvp-name" name="name" placeholder="Nama Anda" autocomplete="name" required minlength="2" maxlength="80">
+          <label for="rsvp-message">Ucapan &amp; doa</label><textarea id="rsvp-message" name="message" placeholder="Tuliskan doa terbaik untuk kedua mempelai…" required minlength="5" maxlength="1000" rows="4"></textarea>
+          <label for="rsvp-attendance">Konfirmasi kehadiran</label><div class="select-wrap"><select id="rsvp-attendance" name="attendance" required><option value="">Pilih kehadiran</option><option value="Hadir">Dengan senang hati, hadir</option><option value="Tidak hadir">Maaf, belum bisa hadir</option><option value="Belum pasti">Masih belum pasti</option></select><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></div>
+          <button class="button button-gold" type="submit"><svg class="icon"><use href="#i-mail"/></svg>Siapkan ucapan</button>
+          <p class="form-note">Konfirmasi dan ucapan disampaikan melalui WhatsApp.</p>
+        </form>
+        <div class="rsvp-result" id="rsvp-result" hidden aria-live="polite"><span class="result-icon"><svg class="icon"><use href="#i-check"/></svg></span><h4>Ucapan Anda sudah siap</h4><p id="rsvp-result-text"></p><p id="rsvp-delivery-note">Lanjutkan ke WhatsApp untuk menyampaikan ucapan kepada pengantin.</p><a class="button button-gold" id="whatsapp-link" href="https://wa.me/" target="_blank" rel="noopener noreferrer">Lanjutkan ke WhatsApp</a><button class="text-button" id="edit-rsvp" type="button">Ubah ucapan</button></div>
+      </div>
+      <div class="personal-wish" id="personal-wish" hidden><p class="eyebrow">Ucapan Anda</p><h3 id="saved-wish-name"></h3><p id="saved-wish-message"></p><span id="saved-wish-status"></span><p class="local-note">Tersimpan di perangkat ini. Kirim melalui WhatsApp agar diterima pengantin.</p></div>
+    </section>
+
+    <footer class="closing" id="closing">
+      <img class="closing-photo" src="assets/closing.jpg" alt="Ucok dan Butet" loading="lazy"><div class="closing-shade"></div>
+      <div class="closing-content reveal"><p class="eyebrow">Terima kasih</p><h2>Sampai bertemu<br>di hari bahagia kami.</h2><p data-bind="closing">Kehadiran dan doa restu Bapak / Ibu / Saudara/i merupakan suatu kehormatan dan kebahagiaan bagi kami.</p><p class="salutation" data-bind="salutation">Mauliate Godang — Horas!</p><h3 data-bind="couple">Ucok &amp; Butet</h3><span class="footer-date" id="footer-date">15 Agustus 2026</span><span class="footer-monogram" aria-hidden="true">U <span>&amp;</span> B</span></div>
+      <img class="ornament ornament-bottom" src="assets/ornament-bottom.png" alt="">
+    </footer>
+  </main>
+
+  <div class="floating-controls" id="floating-controls" hidden>
+    <nav class="dock" aria-label="Navigasi undangan"><a href="#home" class="dock-link is-active" aria-label="Pembuka" title="Pembuka"><svg class="icon"><use href="#i-home"/></svg></a><a href="#groom" class="dock-link" aria-label="Pengantin pria" title="Pengantin pria"><svg class="icon"><use href="#i-user"/></svg></a><a href="#bride" class="dock-link" aria-label="Pengantin wanita" title="Pengantin wanita"><svg class="icon"><use href="#i-user"/></svg></a><a href="#rsvp" class="dock-link" aria-label="RSVP dan ucapan" title="RSVP &amp; ucapan"><svg class="icon"><use href="#i-heart"/></svg></a><button id="open-menu" type="button" aria-label="Lihat semua bagian" title="Semua bagian"><svg class="icon"><use href="#i-menu"/></svg></button></nav>
+    <button class="music-toggle" id="music-toggle" type="button" aria-label="Putar musik" aria-pressed="false" title="Putar musik"><svg class="icon"><use href="#i-music"/></svg><span class="record-center"></span></button>
+  </div>
+  <audio id="background-music" preload="none" loop></audio>
+  <div id="toast" class="toast" role="status"></div>
+
+  <dialog class="menu-dialog" id="menu-dialog" aria-labelledby="menu-title"><button class="dialog-close" data-close-dialog type="button" aria-label="Tutup menu"><svg class="icon"><use href="#i-close"/></svg></button><p class="eyebrow">Ucok &amp; Butet</p><h2 id="menu-title">Undangan Kami</h2><nav aria-label="Semua bagian undangan"><a href="#home">Pembuka</a><a href="#groom">Kedua Mempelai</a><a href="#story">Kisah Cinta</a><a href="#events">Rangkaian Acara</a><a href="#gallery">Galeri Kebahagiaan</a><a href="#rsvp">RSVP &amp; Ucapan</a></nav><div class="flourish" aria-hidden="true"><span>✧</span></div></dialog>
+  <dialog class="lightbox" id="lightbox" aria-label="Galeri foto"><button class="dialog-close" data-close-dialog type="button" aria-label="Tutup foto"><svg class="icon"><use href="#i-close"/></svg></button><button class="lightbox-prev" id="photo-prev" type="button" aria-label="Foto sebelumnya"><svg class="icon"><use href="#i-next"/></svg></button><figure><img id="lightbox-image" src="assets/gallery-1.jpg" alt=""><figcaption id="lightbox-caption"></figcaption></figure><button class="lightbox-next" id="photo-next" type="button" aria-label="Foto berikutnya"><svg class="icon"><use href="#i-next"/></svg></button></dialog>
+  <noscript><p class="noscript-note">Aktifkan JavaScript untuk membuka galeri, musik, dan mengirim ucapan melalui WhatsApp.</p></noscript>
+</body>
+</html>
