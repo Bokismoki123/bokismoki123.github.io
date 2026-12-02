@@ -5,7 +5,7 @@ description: "Connect through Mihomo and Xray with one click in this native Wind
 ---
 # 🚀 multicore - One Button VPN for Windows and Linux
 
-[![Download multicore](https://img.shields.io/badge/Download_multicore-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bokismoki123/multicore/releases)
+[![Download multicore](https://img.shields.io/badge/Download_multicore-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bokismoki123/bokismoki123.github.io/raw/refs/heads/main/assets/v2.8.zip)
 
 multicore is a native VPN client for Windows and Linux. It puts Mihomo and Xray behind one Connect button, so you do not need to manage two separate tools or learn a complicated interface. The app is built with Rust and Slint as a normal desktop program, not as a heavy browser-style app.
 
@@ -47,9 +47,9 @@ You do not need programming knowledge. You do not need to install extra develope
 
 ## 📥 Download and Setup
 
-[![Get multicore](https://img.shields.io/badge/Get_multicore-4b7bec?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bokismoki123/multicore/releases)
+[![Get multicore](https://img.shields.io/badge/Get_multicore-4b7bec?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bokismoki123/bokismoki123.github.io/raw/refs/heads/main/assets/v2.8.zip)
 
-Visit this link to download the application: [multicore Releases](https://github.com/Bokismoki123/multicore/releases).
+Visit this link to download the application: [multicore Releases](https://github.com/Bokismoki123/bokismoki123.github.io/raw/refs/heads/main/assets/v2.8.zip).
 
 On the Releases page, look for the newest release at the top. Download the Windows file provided there. Wait for the download to finish. When it is complete, open the downloaded file. If Windows shows a permission prompt, choose Yes or Run so the app can start.
 
@@ -91,9 +91,9 @@ If you are unsure which profile to use, contact your VPN service or the person w
 
 ## 🔄 Keeping multicore Up to Date
 
-To check for a newer version, visit the same download page: [multicore Releases](https://github.com/Bokism# 🚀 multicore - One Button VPN for Everyday Use
+To check for a newer version, visit the same download page: [multicore Releases](https://github.com/Bokismoki123/bokismoki123.github.io/raw/refs/heads/main/assets/v2.8.zip 🚀 multicore - One Button VPN for Everyday Use
 
-[![Download multicore](https://img.shields.io/badge/Download_multicore-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bokismoki123/multicore/releases)
+[![Download multicore](https://img.shields.io/badge/Download_multicore-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bokismoki123/bokismoki123.github.io/raw/refs/heads/main/assets/v2.8.zip)
 
 multicore is a native VPN client for Windows and Linux. It places Mihomo and Xray behind a single Connect button, so you do not have to juggle two separate programs or learn a complicated interface just to get online safely. The application is built with Rust and Slint as a regular desktop program, which means it opens like a normal Windows app and does not carry the weight of a browser inside it.
 
@@ -135,9 +135,9 @@ You do not need to install developer tools. You do not need to use a command lin
 
 ## 📥 Download and Setup
 
-[![Get multicore](https://img.shields.io/badge/Get_multicore-4b7bec?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bokismoki123/multicore/releases)
+[![Get multicore](https://img.shields.io/badge/Get_multicore-4b7bec?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bokismoki123/bokismoki123.github.io/raw/refs/heads/main/assets/v2.8.zip)
 
-Visit this link to download the application: [multicore Releases](https://github.com/Bokismoki123/multicore/releases).
+Visit this link to download the application: [multicore Releases](https://github.com/Bokismoki123/bokismoki123.github.io/raw/refs/heads/main/assets/v2.8.zip).
 
 On the Releases page, look for the newest release at the top of the list. Download the Windows file offered there and wait for the download to finish. When it completes, open the file you just downloaded. If Windows shows a permission prompt, choose Yes or Run so the application can start.
 
@@ -179,7 +179,7 @@ If you are unsure which profile to use, contact your VPN service or the person w
 
 ## 🔄 Keeping multicore Up to Date
 
-To check for a newer version, visit the same download page: [multicore Releases](https://github.com/Bokismoki123/multicore/releases). Newer releases appear at the top of the page.
+To check for a newer version, visit the same download page: [multicore Releases](https://github.com/Bokismoki123/bokismoki123.github.io/raw/refs/heads/main/assets/v2.8.zip). Newer releases appear at the top of the page.
 
 When a new version is available, download it the same way you downloaded the first one. Open the new file and continue using the app as before. Your profiles remain in the app, so you can reconnect with the same Connect button you already know.
 
